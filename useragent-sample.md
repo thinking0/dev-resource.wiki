@@ -1,0 +1,1 @@
+https://developers.whatismybrowser.com/useragents/explore/software_name/chrome/
